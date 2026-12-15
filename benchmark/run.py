@@ -7,6 +7,11 @@ Contoh:
   python3 run.py --cmd "codex exec -"
   python3 run.py --score-only   # hitung ulang dari results/ yang sudah ada
 
+PERINGATAN: blok kode dari jawaban agent DIJALANKAN pakai node tanpa
+sandbox (akses file/jaringan/env sama seperti user kamu), termasuk saat
+--score-only membaca results/. Jangan nilai hasil dari sumber tak tepercaya
+di mesin utama — pakai VM/container sekali pakai.
+
 Diukur: karakter, kata, baris kode, durasi, lulus tes (blok ```js pertama
 dijalankan pakai node + tes di tasks.json). Token persis tergantung
 tokenizer tiap model; karakter/kata dilaporkan apa adanya, bukan diklaim

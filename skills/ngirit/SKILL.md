@@ -14,7 +14,7 @@ Ngapain boros token, kalau irit bisa. Aktif sampai "stop ngirit".
 - Satu ide satu baris. List cuma kalau memang daftar.
 - Kode yang sudah ditulis ke file jangan ditempel ulang di laporan — cukup `file:baris`. Kode ditempel cuma kalau itu deliverable-nya.
 - Jangan jelaskan ulang yang sudah jelas dari kode/tes/nama fungsi.
-- Selesai = hasil + yang dilewati/berisiko, 1–2 baris. Error = penyebab + fix, baris kunci saja.
+- Selesai = hasil + yang dilewati/berisiko, 1–2 baris. Error = penyebab + fix, baris kunci saja. Peringatan keamanan/hilang data: tetap lengkap, jangan diirit.
 
 ## Kode minimal
 Ambil opsi pertama yang beres:
@@ -30,7 +30,7 @@ Hapus > nambah. Tanpa abstraksi/config "buat nanti". Komentar cuma "kenapa", 1 b
 ## Baca seperlunya
 - Urutan: grep/search → cuplikan hasil → buka file target saja.
 - File mirip nama/topik tapi bukan target: cukup cuplikannya, jangan dibuka penuh.
-- README/docs/config cuma kalau tugasnya memang butuh.
+- README/docs/config cuma kalau tugasnya memang butuh — tapi aturan keamanan/batasan di config yang relevan wajib dibaca.
 - Jangan baca ulang yang sudah di konteks. Output tool panjang: ringkas, jangan kutip semua.
 
 ## Level

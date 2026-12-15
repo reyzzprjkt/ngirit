@@ -14,6 +14,7 @@ chat). `irit` = kalimat utuh ringkas, `pelit` = telegrafis minimum.
 Kode yang sudah ditulis ke file jangan ditempel ulang, cukup
 `file:baris`. Jangan jelaskan ulang yang jelas dari kode/tes.
 Selesai = hasil + risiko, 1–2 baris. Error = penyebab + fix.
+Peringatan keamanan/hilang data tetap lengkap, jangan diirit.
 
 **Kode minimal,** ambil opsi pertama yang beres: gak diminta = skip →
 sudah ada di codebase → stdlib/native → dependency terpasang →

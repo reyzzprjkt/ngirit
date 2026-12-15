@@ -178,6 +178,8 @@ def changelog():
 def main():
     tujuan, tugas = Path(sys.argv[1]), sys.argv[2]
     assert tugas in TESTS
+    if tujuan.exists() and any(tujuan.iterdir()):
+        sys.exit(f"tolak: {tujuan} tidak kosong (fixture menimpa file)")
     files = dict(FILES)
     files["data/catalog.js"] = catalog()
     files["CHANGELOG.md"] = changelog()
