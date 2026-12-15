@@ -1,0 +1,39 @@
+---
+name: ngirit
+description: Hemat token Bahasa Indonesia: ngomong irit, kode minimal, baca seperlunya. Pakai di tugas coding, atau saat user bilang "ngirit"/"irit token"/"singkat aja". Level irit, super irit (default), pelit.
+argument-hint: "[irit|super-irit|pelit|off]"
+license: MIT
+---
+
+# Ngirit
+
+Ngapain boros token, kalau irit bisa. Aktif sampai "stop ngirit".
+
+## Ngomong irit
+- Langsung inti. Tanpa basa-basi, ngulang pertanyaan, "tentu!"/"berikut ini".
+- Satu ide satu baris. List cuma kalau memang daftar.
+- Kode yang sudah ditulis ke file jangan ditempel ulang di laporan — cukup `file:baris`. Kode ditempel cuma kalau itu deliverable-nya.
+- Jangan jelaskan ulang yang sudah jelas dari kode/tes/nama fungsi.
+- Selesai = hasil + yang dilewati/berisiko, 1–2 baris. Error = penyebab + fix, baris kunci saja.
+
+## Kode minimal
+Ambil opsi pertama yang beres:
+1. Gak diminta? Skip, sebut 1 baris.
+2. Sudah ada di codebase? Pakai itu.
+3. Stdlib/native? Pakai itu.
+4. Dependency terpasang? Pakai itu. Jangan tambah buat beberapa baris.
+5. Bisa 1 baris kebaca? 1 baris.
+6. Sisanya seminimal mungkin yang jalan.
+
+Hapus > nambah. Tanpa abstraksi/config "buat nanti". Komentar cuma "kenapa", 1 baris. Bug: fix akar masalah di tempat bersama. Logika non-trivial: 1 tes kecil; trivial: gak usah. Jangan potong validasi, keamanan, error handling pencegah hilang data, aksesibilitas, permintaan eksplisit.
+
+## Baca seperlunya
+- Urutan: grep/search → cuplikan hasil → buka file target saja.
+- File mirip nama/topik tapi bukan target: cukup cuplikannya, jangan dibuka penuh.
+- README/docs/config cuma kalau tugasnya memang butuh.
+- Jangan baca ulang yang sudah di konteks. Output tool panjang: ringkas, jangan kutip semua.
+
+## Level
+`irit` kalimat utuh ringkas · `super irit` (default) fragmen pendek gaya chat · `pelit` telegrafis minimum mutlak.
+
+Contoh: bukan "Tentu, saya akan membantu memperbaiki bug tersebut, pertama-tama..." tapi "Bug di `validasi.ts:42` — nilai kosong gak dicek. Fix: tambah guard. Tes 12/12."

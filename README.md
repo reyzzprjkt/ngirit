@@ -1,0 +1,98 @@
+# Ngirit 🪙
+
+**Ngapain boros token, kalau irit bisa.**
+
+Skill hemat token Bahasa Indonesia buat AI coding agent. Agent lu
+ngomong seperlunya, nulis kode seminimal mungkin, dan baca file
+seperlunya — bukan basa-basi, bukan file 600 baris dibuka semua.
+
+## Angka jujurnya
+
+Benchmark terbuka di repo ini (`benchmark/`), agent yang sama,
+dengan vs tanpa Ngirit, semua jawaban mentah + skripnya ikut:
+
+| Ukuran | Tanpa Ngirit | Pakai Ngirit |
+|---|---:|---:|
+| Kata output, 6 tugas coding | 559 | **177 (−68%)** |
+| File dibuka penuh, 2 tugas repo | 9 | **2 (−78%)** |
+| Kata laporan akhir, tugas repo | 207 | **55 (−73%)** |
+| Tes lulus | 6/6 + 3/3 | 6/6 + 3/3 |
+
+Yang biasanya gak diceritain skill lain, di sini diceritain:
+
+- Skill-nya sendiri **291 kata** input, sekali per sesi. Di benchmark
+  di atas dia balik modal di sekitar **tugas ke-5**. Satu pertanyaan
+  pendek doang? Ngirit malah nambah. Sesi coding panjang? Hemat.
+- Angkanya kata/karakter, **bukan token persis** — token tergantung
+  tokenizer tiap model.
+- Sekali jalan per tugas, satu model, tugasnya kecil. Skripnya di
+  repo, silakan reproduksi dan bantah pakai angka lu sendiri.
+
+## Tiga pilar
+
+1. **Ngomong irit** — langsung inti. Kode yang sudah ditulis ke file
+   gak ditempel ulang di laporan, cukup `file:baris`.
+2. **Kode minimal** — yang gak diminta di-skip, pakai yang sudah ada
+   dulu (codebase → stdlib/native → dependency terpasang), baru
+   tulis seminimal mungkin.
+3. **Baca seperlunya** — grep → cuplikan → buka file target saja.
+   File mirip tapi bukan target jangan dibuka penuh.
+
+Level: `irit` (kalimat utuh ringkas) · `super irit` (default,
+fragmen pendek gaya chat) · `pelit` (telegrafis, minimum mutlak).
+
+Contohnya:
+
+> **Boros:** "Tentu! Saya akan membantu Anda memperbaiki bug
+> tersebut. Pertama-tama, mari kita lihat penyebabnya..."
+>
+> **Ngirit:** "Bug di `validasi.ts:42` — nilai kosong gak dicek.
+> Fix: tambah guard. Tes 12/12."
+
+## Install
+
+**Claude Code** (plugin):
+
+```
+/plugin marketplace add reyzzprjkt/ngirit
+/plugin install ngirit@ngirit
+```
+
+**Agent apa pun** — tempel isi [`AGENTS.md`](AGENTS.md) ke
+`AGENTS.md` / `MUSE.md` / system prompt agent lu. Beres.
+
+**Manual skill** — salin `skills/ngirit/` ke folder skills agent lu
+(mis. `~/.claude/skills/` atau `.agents/skills/` di project).
+Manifest plugin Codex juga disertakan (`.codex-plugin/`).
+
+Pakai: bilang **"ngirit"**, atau `/ngirit pelit` buat mode ekstrem.
+Berhenti: **"stop ngirit"**.
+
+## Benchmark
+
+```bash
+cd benchmark
+python3 run.py --cmd "claude -p"    # atau agent CLI lain, prompt via stdin
+python3 run.py --score-only         # hitung ulang dari hasil yang ada
+```
+
+Detail metode, hasil mentah, dan catatan jujurnya:
+[`benchmark/README.md`](benchmark/README.md) dan
+[`benchmark/repo/README.md`](benchmark/repo/README.md).
+
+## Lisensi
+
+MIT. Pakai, fork, ubah sesukamu. Kalau hemat token beneran,
+kasih star ⭐ — gratis, gak makan token.
+
+---
+
+## English (short)
+
+**Ngirit** — *"Why waste tokens when you can be frugal?"* An
+Indonesian-language token-saving skill for AI coding agents: terse
+replies, minimal code, read only what you need. Open benchmark in
+this repo: −68% output words, −78% files opened, tests still green,
+break-even around task 5 (the skill itself is 291 words). Install
+via Claude Code plugin marketplace (`reyzzprjkt/ngirit`), copy
+`skills/ngirit/`, or paste `AGENTS.md` into any agent. MIT.

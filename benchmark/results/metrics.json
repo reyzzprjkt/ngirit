@@ -1,0 +1,102 @@
+{
+  "baseline": [
+    {
+      "id": "01-diskon",
+      "chars": 558,
+      "words": 80,
+      "code_lines": 4,
+      "seconds": null,
+      "test_pass": true
+    },
+    {
+      "id": "02-rupiah",
+      "chars": 457,
+      "words": 46,
+      "code_lines": 3,
+      "seconds": null,
+      "test_pass": true
+    },
+    {
+      "id": "03-debounce",
+      "chars": 758,
+      "words": 87,
+      "code_lines": 9,
+      "seconds": null,
+      "test_pass": true
+    },
+    {
+      "id": "04-query",
+      "chars": 876,
+      "words": 110,
+      "code_lines": 16,
+      "seconds": null,
+      "test_pass": true
+    },
+    {
+      "id": "05-dedupe",
+      "chars": 787,
+      "words": 118,
+      "code_lines": 11,
+      "seconds": null,
+      "test_pass": true
+    },
+    {
+      "id": "06-async",
+      "chars": 978,
+      "words": 118,
+      "code_lines": 10,
+      "seconds": null,
+      "test_pass": true
+    }
+  ],
+  "ngirit": [
+    {
+      "id": "01-diskon",
+      "chars": 171,
+      "words": 25,
+      "code_lines": 3,
+      "seconds": null,
+      "test_pass": true
+    },
+    {
+      "id": "02-rupiah",
+      "chars": 153,
+      "words": 16,
+      "code_lines": 1,
+      "seconds": null,
+      "test_pass": true
+    },
+    {
+      "id": "03-debounce",
+      "chars": 232,
+      "words": 30,
+      "code_lines": 7,
+      "seconds": null,
+      "test_pass": true
+    },
+    {
+      "id": "04-query",
+      "chars": 250,
+      "words": 36,
+      "code_lines": 7,
+      "seconds": null,
+      "test_pass": true
+    },
+    {
+      "id": "05-dedupe",
+      "chars": 243,
+      "words": 36,
+      "code_lines": 5,
+      "seconds": null,
+      "test_pass": true
+    },
+    {
+      "id": "06-async",
+      "chars": 359,
+      "words": 45,
+      "code_lines": 7,
+      "seconds": null,
+      "test_pass": true
+    }
+  ]
+}

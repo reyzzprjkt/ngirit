@@ -1,0 +1,103 @@
+#!/usr/bin/env python3
+"""Benchmark Ngirit: agent yang sama, dengan vs tanpa skill.
+
+Prompt dikirim lewat stdin ke perintah agent, stdout = jawaban.
+Contoh:
+  python3 run.py --cmd "claude -p"
+  python3 run.py --cmd "codex exec -"
+  python3 run.py --score-only   # hitung ulang dari results/ yang sudah ada
+
+Diukur: karakter, kata, baris kode, durasi, lulus tes (blok ```js pertama
+dijalankan pakai node + tes di tasks.json). Token persis tergantung
+tokenizer tiap model; karakter/kata dilaporkan apa adanya, bukan diklaim
+sebagai token.
+"""
+import argparse, json, re, subprocess, sys, time
+from pathlib import Path
+
+ROOT = Path(__file__).parent
+TASKS = json.loads((ROOT / "tasks.json").read_text())
+SKILL = (ROOT.parent / "skills/ngirit/SKILL.md").read_text()
+
+
+def code_block(text):
+    blocks = re.findall(r"```(?:js|javascript)?\n(.*?)```", text, re.S)
+    for b in blocks:  # blok fungsi utama, bukan contoh pemakaian
+        if "function " in b or "=>" in b:
+            return b
+    return blocks[0] if blocks else ""
+
+
+def run_test(task, answer):
+    code = code_block(answer)
+    if not code:
+        return False
+    try:
+        r = subprocess.run(["node", "-e", code + "\n" + task["test"]],
+                           capture_output=True, text=True, timeout=10)
+        return r.returncode == 0
+    except Exception:
+        return False
+
+
+def metrics(task, answer, seconds=None):
+    code = code_block(answer)
+    return {
+        "id": task["id"],
+        "chars": len(answer),
+        "words": len(answer.split()),
+        "code_lines": len([l for l in code.splitlines() if l.strip()]),
+        "seconds": round(seconds, 1) if seconds is not None else None,
+        "test_pass": run_test(task, answer),
+    }
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--cmd", help="perintah agent, prompt via stdin")
+    ap.add_argument("--score-only", action="store_true")
+    args = ap.parse_args()
+    if not args.cmd and not args.score_only:
+        sys.exit("butuh --cmd atau --score-only")
+
+    report = {}
+    for mode in ("baseline", "ngirit"):
+        out_dir = ROOT / "results" / mode
+        out_dir.mkdir(parents=True, exist_ok=True)
+        rows = []
+        for task in TASKS:
+            f = out_dir / f"{task['id']}.md"
+            seconds = None
+            if args.cmd:
+                prompt = task["prompt"]
+                if mode == "ngirit":
+                    prompt = SKILL + "\n\n---\n\n" + prompt
+                t0 = time.time()
+                r = subprocess.run(args.cmd, shell=True, input=prompt,
+                                   capture_output=True, text=True, timeout=600)
+                seconds = time.time() - t0
+                f.write_text(r.stdout)
+            if not f.exists():
+                sys.exit(f"belum ada hasil: {f}")
+            rows.append(metrics(task, f.read_text(), seconds))
+        report[mode] = rows
+
+    (ROOT / "results/metrics.json").write_text(json.dumps(report, indent=2))
+    print(f"{'tugas':14} {'kata base':>9} {'kata ngirit':>11} {'kode base':>9} "
+          f"{'kode ngirit':>11} {'tes base':>8} {'tes ngirit':>10}")
+    for b, n in zip(report["baseline"], report["ngirit"]):
+        print(f"{b['id']:14} {b['words']:>9} {n['words']:>11} {b['code_lines']:>9} "
+              f"{n['code_lines']:>11} {str(b['test_pass']):>8} {str(n['test_pass']):>10}")
+    for key in ("words", "chars", "code_lines"):
+        tb = sum(r[key] for r in report["baseline"])
+        tn = sum(r[key] for r in report["ngirit"])
+        print(f"total {key}: baseline {tb} -> ngirit {tn} ({(tn-tb)/tb*100:+.1f}%)")
+    for mode in report:
+        ok = sum(r["test_pass"] for r in report[mode])
+        print(f"tes lulus {mode}: {ok}/{len(TASKS)}")
+    print(f"catatan: skill sendiri {len(SKILL.split())} kata input, "
+          "sekali per sesi, belum dihitung di angka output di atas.")
+
+
+if __name__ == "__main__":
+    main()
