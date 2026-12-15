@@ -1,6 +1,10 @@
-# Ngirit 🪙
+<p align="center">
+  <img src="assets/icon.png" alt="Ngirit — kucing berkacamata lagi ngetik" width="180">
+</p>
 
-**Ngapain boros token, kalau irit bisa.**
+<h1 align="center">Ngirit 🪙</h1>
+
+<p align="center"><strong>Ngapain boros token, kalau irit bisa.</strong></p>
 
 Skill hemat token Bahasa Indonesia buat AI coding agent. Agent lu
 ngomong seperlunya, nulis kode seminimal mungkin, dan baca file
