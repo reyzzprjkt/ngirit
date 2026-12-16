@@ -7,17 +7,20 @@ Contoh:
   python3 run.py --cmd "codex exec -"
   python3 run.py --score-only   # hitung ulang dari results/ yang sudah ada
 
-PERINGATAN: blok kode dari jawaban agent DIJALANKAN pakai node tanpa
-sandbox (akses file/jaringan/env sama seperti user kamu), termasuk saat
---score-only membaca results/. Jangan nilai hasil dari sumber tak tepercaya
-di mesin utama — pakai VM/container sekali pakai.
+PERINGATAN: blok kode dari jawaban agent DIJALANKAN pakai node, termasuk
+saat --score-only membaca results/. Tes jalan dengan permission model
+Node (--permission: baca/tulis file, child process, worker, addon
+ditolak), env kosong, dan cwd folder sementara. Tapi permission model
+Node TIDAK memblokir jaringan, dan Node lama tanpa --permission jalan
+tanpa pembatasan itu (ada peringatan di stderr). Jangan nilai hasil dari
+sumber tak tepercaya di mesin utama — pakai VM/container sekali pakai.
 
 Diukur: karakter, kata, baris kode, durasi, lulus tes (blok ```js pertama
 dijalankan pakai node + tes di tasks.json). Token persis tergantung
 tokenizer tiap model; karakter/kata dilaporkan apa adanya, bukan diklaim
 sebagai token.
 """
-import argparse, json, re, subprocess, sys, time
+import argparse, json, re, subprocess, sys, tempfile, time
 from pathlib import Path
 
 ROOT = Path(__file__).parent
@@ -33,13 +36,35 @@ def code_block(text):
     return blocks[0] if blocks else ""
 
 
+_permission = None
+
+
+def node_permission():
+    """True kalau node mendukung --permission (Node >= 22)."""
+    global _permission
+    if _permission is None:
+        try:
+            r = subprocess.run(["node", "--permission", "-e", ""],
+                               capture_output=True, timeout=10)
+            _permission = r.returncode == 0
+        except Exception:
+            _permission = False
+        if not _permission:
+            print("peringatan: node tanpa --permission, tes jalan tanpa "
+                  "pembatasan file/child-process", file=sys.stderr)
+    return _permission
+
+
 def run_test(task, answer):
     code = code_block(answer)
     if not code:
         return False
+    cmd = ["node"] + (["--permission"] if node_permission() else []) + \
+        ["-e", code + "\n" + task["test"]]
     try:
-        r = subprocess.run(["node", "-e", code + "\n" + task["test"]],
-                           capture_output=True, text=True, timeout=10)
+        with tempfile.TemporaryDirectory() as tmp:
+            r = subprocess.run(cmd, capture_output=True, text=True,
+                               timeout=10, cwd=tmp, env={})
         return r.returncode == 0
     except Exception:
         return False

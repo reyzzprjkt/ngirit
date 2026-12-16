@@ -43,10 +43,13 @@ Karakter total: 4.414 → 1.408 (−68,1%).
 
 ## Reproduksi sendiri
 
-⚠️ `run.py` menjalankan blok kode dari jawaban agent pakai Node **tanpa
-sandbox** (akses file/jaringan/env seperti user kamu), termasuk
-`--score-only`. Jangan nilai `results/` dari sumber tak tepercaya di mesin
-utama — pakai VM/container sekali pakai.
+⚠️ `run.py` menjalankan blok kode dari jawaban agent pakai Node, termasuk
+`--score-only`. Tesnya dibatasi permission model Node (`--permission`:
+baca/tulis file, child process, worker, dan addon ditolak), env kosong,
+cwd folder sementara. Tapi permission model Node **tidak memblokir
+jaringan**, dan Node lama tanpa `--permission` jalan tanpa pembatasan itu
+(ada peringatan di stderr). Jadi jangan nilai `results/` dari sumber tak
+tepercaya di mesin utama — pakai VM/container sekali pakai.
 
 ```bash
 python3 run.py --cmd "claude -p"     # atau agent CLI lain, prompt via stdin

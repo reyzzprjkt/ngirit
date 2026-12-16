@@ -70,7 +70,8 @@ Contohnya:
 (mis. `~/.claude/skills/` atau `.agents/skills/` di project).
 Manifest plugin Codex juga disertakan (`.codex-plugin/`).
 
-Pakai: bilang **"ngirit"**, atau `/ngirit pelit` buat mode ekstrem.
+Pakai: bilang **"ngirit"**, atau ketik `/ngirit:ngirit pelit`
+(install plugin) / `/ngirit pelit` (install manual) buat mode ekstrem.
 Berhenti: **"stop ngirit"**.
 
 ## Benchmark
