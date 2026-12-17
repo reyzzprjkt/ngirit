@@ -26,15 +26,22 @@ Karakter total: 4.414 → 1.408 (−68,1%).
   output hemat 371 kata, jadi **belum balik modal**: titik impasnya
   sekitar 7–8 tugas seukuran ini dalam satu sesi. Sesi pendek satu
   pertanyaan = Ngirit malah nambah. Sesi coding panjang = hemat.
-- Setelah benchmark ini skill dipangkas jadi 291 kata lalu **diukur
+- Setelah benchmark ini skill dipangkas jadi 297 kata lalu **diukur
   ulang** (mode Ngirit saja, baseline tidak diulang, jawaban mentah di
   `results/ngirit-v2/`): output **177 kata** (−68,3% dari baseline,
   v1 188), karakter 1.306 (−70,4%), baris kode tetap 30, tes 6/6.
-  Hemat output 382 kata dalam 6 tugas vs skill 291 kata = sudah
+  Hemat output 382 kata dalam 6 tugas vs skill 297 kata = sudah
   balik modal di dalam 6 tugas itu, impas di sekitar tugas ke-5.
   Selisih v1→v2 kecil dan bisa sebagian variansi antar-run.
 - Sekali jalan per tugas, tugasnya kecil, satu model. Variansi belum
   diukur.
+- Hitungan kata skill = token dipisah whitespace (metode `run.py`,
+  sama kayak `len(teks.split())` Python). `wc -w` di locale POSIX
+  ngasih angka lebih kecil (307 vs 314) karena token non-ASCII yang
+  berdiri sendiri (—, →, ·) gak kehitung — angka lama 291/307 di
+  README itu dari `wc`, sudah dikoreksi jadi 297/314. Angka 441 kata
+  v1 di atas juga hitungan `wc` saat itu dan versi file-nya sudah
+  gak ada buat dihitung ulang, jadi jangan dibandingin persis.
 - Pilar "baca seperlunya" belum teruji di benchmark ini — tugasnya
   tanpa baca file. Lihat `repo/README.md` buat benchmark repo-nya.
 - Agent baseline tahu konteks project ini dari sesi induknya, jadi
