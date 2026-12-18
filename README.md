@@ -70,6 +70,11 @@ Contohnya:
 (mis. `~/.claude/skills/` atau `.agents/skills/` di project).
 Manifest plugin Codex juga disertakan (`.codex-plugin/`).
 
+**Muse** — salin [`.github/muse-instructions.md`](.github/muse-instructions.md)
+ke `.github/` di repo lu.
+**Cursor** — salin [`.cursor/rules/ngirit.mdc`](.cursor/rules/ngirit.mdc)
+ke `.cursor/rules/` di project lu.
+
 Pakai: bilang **"ngirit"**, atau ketik `/ngirit:ngirit pelit`
 (install plugin) / `/ngirit pelit` (install manual) buat mode ekstrem.
 Berhenti: **"stop ngirit"**.
