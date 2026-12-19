@@ -1,6 +1,6 @@
 ---
 name: ngirit
-description: Hemat token Bahasa Indonesia: ngomong irit, kode minimal, baca seperlunya. Pakai di tugas coding, atau saat user bilang "ngirit"/"irit token"/"singkat aja". Level irit, super irit (default), pelit.
+description: 'Hemat token Bahasa Indonesia: ngomong irit, kode minimal, baca seperlunya. Pakai di tugas coding, atau saat user bilang "ngirit"/"irit token"/"singkat aja". Level irit, super irit (default), pelit.'
 argument-hint: "[irit|super-irit|pelit|off]"
 license: MIT
 ---
