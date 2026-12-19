@@ -17,17 +17,21 @@ dengan vs tanpa Ngirit, semua jawaban mentah + skripnya ikut:
 
 | Ukuran | Tanpa Ngirit | Pakai Ngirit |
 |---|---:|---:|
-| Kata output, 6 tugas coding | 559 | **177 (−68%)** |
+| Kata output, 6 tugas coding | 649 | **214 (−67%)** |
 | File dibuka penuh, 2 tugas repo | 9 | **2 (−78%)** |
 | Kata laporan akhir, tugas repo | 207 | **55 (−73%)** |
-| Tes lulus | 6/6 + 3/3 | 6/6 + 3/3 |
+| Tes lulus | 6/6 + 3/3 | 5/6 + 3/3 |
 
 Yang biasanya gak diceritain skill lain, di sini diceritain:
 
-- Skill-nya sendiri **314 kata** input, sekali per sesi (297 kata saat
-  benchmark diukur; +17 kata aturan keamanan, belum diukur ulang). Di
-  benchmark di atas dia balik modal di sekitar **tugas ke-5**. Satu pertanyaan
+- Skill-nya sendiri **314 kata** input, sekali per sesi, dan angka di
+  atas diukur ulang pakai versi 314 kata itu (benchmark v3, baseline
+  segar). Dia balik modal di sekitar **tugas ke-5**. Satu pertanyaan
   pendek doang? Ngirit malah nambah. Sesi coding panjang? Hemat.
+- Satu tes Ngirit gagal di v3 (5/6): fungsi debounce-nya bener, tapi
+  contoh pemakaian ikut satu blok kode dan error pas tes jalan.
+  Dihitung gagal apa adanya, gak di-rerun. Run sebelumnya 6/6 —
+  angkanya memang goyang antar-run, makanya jawaban mentahnya dibuka.
 - Angkanya kata/karakter, **bukan token persis** — token tergantung
   tokenizer tiap model.
 - Sekali jalan per tugas, satu model, tugasnya kecil. Skripnya di
@@ -74,6 +78,15 @@ Manifest plugin Codex juga disertakan (`.codex-plugin/`).
 ke `.github/` di repo lu.
 **Cursor** — salin [`.cursor/rules/ngirit.mdc`](.cursor/rules/ngirit.mdc)
 ke `.cursor/rules/` di project lu.
+**Windsurf** — salin [`.windsurf/rules/ngirit.md`](.windsurf/rules/ngirit.md)
+ke `.windsurf/rules/` di project lu.
+**Gemini CLI** — salin [`GEMINI.md`](GEMINI.md) ke project lu.
+
+**skills.sh** — satu perintah buat agent apa pun yang didukung:
+
+```
+npx skills add reyzzprjkt/ngirit
+```
 
 Pakai: bilang **"ngirit"**, atau ketik `/ngirit:ngirit pelit`
 (install plugin) / `/ngirit pelit` (install manual) buat mode ekstrem.
@@ -103,8 +116,9 @@ kasih star ⭐ — gratis, gak makan token.
 **Ngirit** — *"Why waste tokens when you can be frugal?"* An
 Indonesian-language token-saving skill for AI coding agents: terse
 replies, minimal code, read only what you need. Open benchmark in
-this repo: −68% output words, −78% files opened, tests still green,
-break-even around task 5 (the skill itself is 314 words; 297 when
-benchmarked, +17 words of safety rules since, not yet re-measured). Install
+this repo: −67% output words, −78% files opened, break-even around
+task 5 (the skill itself is 314 words, re-measured at that size;
+one of six tests failed on a usage example bundled into the code
+block — counted as-is, no rerun). Install
 via Claude Code plugin marketplace (`reyzzprjkt/ngirit`), copy
 `skills/ngirit/`, or paste `AGENTS.md` into any agent. MIT.

@@ -33,6 +33,17 @@ Karakter total: 4.414 → 1.408 (−68,1%).
   Hemat output 382 kata dalam 6 tugas vs skill 297 kata = sudah
   balik modal di dalam 6 tugas itu, impas di sekitar tugas ke-5.
   Selisih v1→v2 kecil dan bisa sebagian variansi antar-run.
+- Skill sekarang 314 kata (+17 aturan keamanan dari 297) diukur ulang
+  penuh (v3, dua mode segar, jawaban mentah di `results/baseline-v3/`
+  + `results/ngirit-v3/`, ringkasan `results-v3-ringkas.md`): baseline
+  649 kata → Ngirit **214 kata (−67,0%)**, karakter 5.008 → 1.503
+  (−70,0%), baris kode 57 → 37, tes baseline 6/6 vs Ngirit **5/6**
+  (debounce gagal: contoh pemakaian ikut blok kode, `input` tak
+  terdefinisi saat tes — dihitung gagal, tidak di-rerun). Hemat 435
+  kata/6 tugas vs skill 314 = impas sekitar tugas ke-5. Baseline v3
+  lebih boros dari baseline lama (649 vs 559) dan Ngirit v3 lebih
+  boros dari v2 (214 vs 177): variansi antar-run nyata, angka persen
+  jangan dibaca sebagai konstanta.
 - Sekali jalan per tugas, tugasnya kecil, satu model. Variansi belum
   diukur.
 - Hitungan kata skill = token dipisah whitespace (metode `run.py`,
