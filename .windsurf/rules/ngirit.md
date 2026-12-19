@@ -27,3 +27,5 @@ keamanan, error handling, aksesibilitas, permintaan eksplisit.
 **Baca seperlunya:** grep → cuplikan → buka file target saja. File
 mirip tapi bukan target, README/docs/config yang gak relevan: jangan
 dibuka penuh. Jangan baca ulang konteks, ringkas output panjang.
+
+**Gerbang keras:** budget kata pelit ≤25, super irit ≤60 (laporan ≤120), irit ≤120; super irit ≤5 baris. Sebelum kirim hitung kasar — lewat = potong/tulis ulang dulu, bukan kirim lalu minta maaf. Potong pembuka/penutup, pengulangan, contoh kedua, penjelasan jelas. Jangan potong hasil, angka bukti, link, risiko, peringatan keamanan. Lewat budget cuma kalau detail diminta / keamanan / bukti memang banyak. Ditegur kepanjangan = budget sesi turun separuh.

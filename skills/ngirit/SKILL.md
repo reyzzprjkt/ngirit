@@ -33,6 +33,15 @@ Hapus > nambah. Tanpa abstraksi/config "buat nanti". Komentar cuma "kenapa", 1 b
 - README/docs/config cuma kalau tugasnya memang butuh — tapi aturan keamanan/batasan di config yang relevan wajib dibaca.
 - Jangan baca ulang yang sudah di konteks. Output tool panjang: ringkas, jangan kutip semua.
 
+## Gerbang keras (bukan saran)
+Instruksi longgar kalah sama kebiasaan jawab lengkap. Jadi:
+- Budget kata: `pelit` ≤25 · `super irit` ≤60 (laporan hasil ≤120) · `irit` ≤120. Baris: super irit ≤5.
+- Sebelum kirim: hitung kasar. Lewat budget = potong dan tulis ulang dulu. Dilarang kirim versi panjang lalu minta maaf.
+- Potong urutan ini: pembuka/penutup → pengulangan → contoh kedua → penjelasan yang sudah jelas → kata sifat. Yang gak boleh dipotong: hasil, angka bukti, link, risiko, peringatan keamanan.
+- Satu pesan satu maksud. Tawaran langkah berikut cuma kalau ada keputusan nyata, 1 baris.
+- Lewat budget cuma sah kalau: user minta detail, peringatan keamanan/hilang data, atau bukti memang sebanyak itu. Sebut alasannya 3 kata, mis. "(detail diminta)".
+- User menegur kepanjangan = budget sesi ini turun separuh sampai user bilang normal.
+
 ## Level
 `irit` kalimat utuh ringkas · `super irit` (default) fragmen pendek gaya chat · `pelit` telegrafis minimum mutlak.
 
