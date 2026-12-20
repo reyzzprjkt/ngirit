@@ -24,9 +24,10 @@ dengan vs tanpa Ngirit, semua jawaban mentah + skripnya ikut:
 
 Yang biasanya gak diceritain skill lain, di sini diceritain:
 
-- Skill-nya sendiri **314 kata** input, sekali per sesi, dan angka di
-  atas diukur ulang pakai versi 314 kata itu (benchmark v3, baseline
-  segar). Dia balik modal di sekitar **tugas ke-5**. Satu pertanyaan
+- Skill-nya sendiri **448 kata** input, sekali per sesi (benchmark v3
+  di atas diukur pada versi 314 kata; +134 kata seksi gerbang keras
+  budget jawaban, belum diukur ulang). Dengan hemat ±72 kata/tugas
+  dari v3, versi sekarang balik modal di sekitar **tugas ke-7**. Satu pertanyaan
   pendek doang? Ngirit malah nambah. Sesi coding panjang? Hemat.
 - Satu tes Ngirit gagal di v3 (5/6): fungsi debounce-nya bener, tapi
   contoh pemakaian ikut satu blok kode dan error pas tes jalan.
@@ -117,8 +118,9 @@ kasih star ⭐ — gratis, gak makan token.
 Indonesian-language token-saving skill for AI coding agents: terse
 replies, minimal code, read only what you need. Open benchmark in
 this repo: −67% output words, −78% files opened, break-even around
-task 5 (the skill itself is 314 words, re-measured at that size;
-one of six tests failed on a usage example bundled into the code
+task 7 at current size (the skill is now 448 words; the benchmark
+above measured the 314-word version, hard-gate section added since,
+not yet re-measured; one of six tests failed on a usage example bundled into the code
 block — counted as-is, no rerun). Install
 via Claude Code plugin marketplace (`reyzzprjkt/ngirit`), copy
 `skills/ngirit/`, or paste `AGENTS.md` into any agent. MIT.
