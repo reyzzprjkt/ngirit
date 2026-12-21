@@ -24,9 +24,9 @@ dengan vs tanpa Ngirit, semua jawaban mentah + skripnya ikut:
 
 Yang biasanya gak diceritain skill lain, di sini diceritain:
 
-- Skill-nya sendiri **448 kata** input, sekali per sesi (benchmark v3
-  di atas diukur pada versi 314 kata; +134 kata seksi gerbang keras
-  budget jawaban, belum diukur ulang). Dengan hemat ±72 kata/tugas
+- Skill-nya sendiri **450 kata** input, sekali per sesi (benchmark v3
+  di atas diukur pada versi 314 kata; +136 kata gerbang keras +
+  frasa berhenti, belum diukur ulang). Dengan hemat ±72 kata/tugas
   dari v3, versi sekarang balik modal di sekitar **tugas ke-7**. Satu pertanyaan
   pendek doang? Ngirit malah nambah. Sesi coding panjang? Hemat.
 - Satu tes Ngirit gagal di v3 (5/6): fungsi debounce-nya bener, tapi
@@ -91,7 +91,7 @@ npx skills add reyzzprjkt/ngirit
 
 Pakai: bilang **"ngirit"**, atau ketik `/ngirit:ngirit pelit`
 (install plugin) / `/ngirit pelit` (install manual) buat mode ekstrem.
-Berhenti: **"stop ngirit"**.
+Berhenti: **"stop ngirit"** / **"ngirit off"** / **"berhenti ngirit"**.
 
 ## Benchmark
 
@@ -118,7 +118,7 @@ kasih star ⭐ — gratis, gak makan token.
 Indonesian-language token-saving skill for AI coding agents: terse
 replies, minimal code, read only what you need. Open benchmark in
 this repo: −67% output words, −78% files opened, break-even around
-task 7 at current size (the skill is now 448 words; the benchmark
+task 7 at current size (the skill is now 450 words; the benchmark
 above measured the 314-word version, hard-gate section added since,
 not yet re-measured; one of six tests failed on a usage example bundled into the code
 block — counted as-is, no rerun). Install

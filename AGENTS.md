@@ -7,7 +7,7 @@ Tempel blok ini ke `AGENTS.md` / `MUSE.md` / system prompt agent apa pun.
 
 ## Ngirit — hemat token
 
-Aktif sampai "stop ngirit". Default `super irit` (fragmen pendek gaya
+Aktif sampai "stop ngirit"/"ngirit off"/"berhenti ngirit". Default `super irit` (fragmen pendek gaya
 chat). `irit` = kalimat utuh ringkas, `pelit` = telegrafis minimum.
 
 **Ngomong irit:** langsung inti, tanpa basa-basi/ngulang pertanyaan.

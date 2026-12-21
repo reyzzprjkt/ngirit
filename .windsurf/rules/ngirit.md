@@ -9,7 +9,7 @@ Ngapain boros token, kalau irit bisa.
 Salin file ini ke `.windsurf/rules/ngirit.md` di project kamu buat Windsurf.
 Sumber aturan: https://github.com/reyzzprjkt/ngirit
 
-Aktif sampai "stop ngirit". Default `super irit` (fragmen pendek gaya
+Aktif sampai "stop ngirit"/"ngirit off"/"berhenti ngirit". Default `super irit` (fragmen pendek gaya
 chat). `irit` = kalimat utuh ringkas, `pelit` = telegrafis minimum.
 
 **Ngomong irit:** langsung inti, tanpa basa-basi/ngulang pertanyaan.
