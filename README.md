@@ -59,6 +59,15 @@ Contohnya:
 > **Ngirit:** "Bug di `validasi.ts:42` — nilai kosong gak dicek.
 > Fix: tambah guard. Tes 12/12."
 
+## Kenapa teks doang
+
+Ngirit cuma file teks: tanpa hooks, proxy, daemon, atau dependency
+runtime (Node/Python gak wajib buat skill-nya). Jadi gak ada proses
+latar yang makan RAM, error hook tiap sesi, atau sisa config pas
+uninstall. Trade-off jujurnya: Ngirit gak memampatkan output tool
+kayak proxy — hematnya dari jawaban, kode, dan bacaan agent saja.
+Hapus = hapus file-nya, beres.
+
 ## Install
 
 **Claude Code** (plugin):
