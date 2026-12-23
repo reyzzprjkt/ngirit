@@ -114,6 +114,8 @@ Detail metode, hasil mentah, dan catatan jujurnya:
 [`benchmark/README.md`](benchmark/README.md) dan
 [`benchmark/repo/README.md`](benchmark/repo/README.md).
 
+Riwayat perubahan: [`CHANGELOG.md`](CHANGELOG.md).
+
 ## Lisensi
 
 MIT. Pakai, fork, ubah sesukamu. Kalau hemat token beneran,
