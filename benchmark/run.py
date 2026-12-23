@@ -20,8 +20,17 @@ dijalankan pakai node + tes di tasks.json). Token persis tergantung
 tokenizer tiap model; karakter/kata dilaporkan apa adanya, bukan diklaim
 sebagai token.
 """
-import argparse, json, re, subprocess, sys, tempfile, time
+import argparse, json, os, re, shutil, subprocess, sys, tempfile, time
 from pathlib import Path
+
+# which() menghormati PATHEXT Windows: shim .cmd (Volta/nvm-windows)
+# ketemu, bukan cuma node.exe. Tanpa ini tes gagal diam-diam di Windows.
+NODE = shutil.which("node")
+# env kosong total bikin shim Windows mati (butuh PATH/ComSpec/SystemRoot);
+# wariskan yang minimal itu saja, tetap tanpa env user lain.
+TEST_ENV = {k: os.environ[k] for k in
+            ("PATH", "SystemRoot", "ComSpec", "TEMP", "TMP")
+            if k in os.environ} if os.name == "nt" else {}
 
 ROOT = Path(__file__).parent
 TASKS = json.loads((ROOT / "tasks.json").read_text())
@@ -42,9 +51,15 @@ _permission = None
 def node_permission():
     """True kalau node mendukung --permission (Node >= 22)."""
     global _permission
+    if not NODE and _permission is None:
+        _permission = False
+        print("peringatan: node tidak ditemukan di PATH, semua tes "
+              "dihitung gagal", file=sys.stderr)
+    if not NODE:
+        return False
     if _permission is None:
         try:
-            r = subprocess.run(["node", "--permission", "-e", ""],
+            r = subprocess.run([NODE, "--permission", "-e", ""],
                                capture_output=True, timeout=10)
             _permission = r.returncode == 0
         except Exception:
@@ -57,14 +72,14 @@ def node_permission():
 
 def run_test(task, answer):
     code = code_block(answer)
-    if not code:
+    if not code or not NODE:
         return False
-    cmd = ["node"] + (["--permission"] if node_permission() else []) + \
+    cmd = [NODE] + (["--permission"] if node_permission() else []) + \
         ["-e", code + "\n" + task["test"]]
     try:
         with tempfile.TemporaryDirectory() as tmp:
             r = subprocess.run(cmd, capture_output=True, text=True,
-                               timeout=10, cwd=tmp, env={})
+                               timeout=10, cwd=tmp, env=TEST_ENV)
         return r.returncode == 0
     except Exception:
         return False
