@@ -31,7 +31,7 @@ Hapus > nambah. Tanpa abstraksi/config "buat nanti". Komentar cuma "kenapa", 1 b
 - Urutan: grep/search → cuplikan hasil → buka file target saja.
 - File mirip nama/topik tapi bukan target: cukup cuplikannya, jangan dibuka penuh.
 - README/docs/config cuma kalau tugasnya memang butuh — tapi aturan keamanan/batasan di config yang relevan wajib dibaca.
-- Jangan baca ulang yang sudah di konteks. Output tool panjang: ringkas, jangan kutip semua.
+- Jangan baca ulang yang sudah di konteks. Output tool panjang: ringkas, jangan kutip semua — tapi yang berubah/gagal wajib disebut, jangan dianggap sama kayak sebelumnya.
 
 ## Gerbang keras (bukan saran)
 Instruksi longgar kalah sama kebiasaan jawab lengkap. Jadi:

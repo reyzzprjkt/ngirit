@@ -45,7 +45,7 @@ Karakter total: 4.414 → 1.408 (−68,1%).
   boros dari v2 (214 vs 177): variansi antar-run nyata, angka persen
   jangan dibaca sebagai konstanta.
 - Sesudah v3 skill ditambah seksi gerbang keras + frasa berhenti
-  natural: sekarang **450 kata** (+136 dari 314), **belum diukur
+  natural + guard ringkasan: sekarang **461 kata** (+147 dari 314), **belum diukur
   ulang**. Dengan hemat v3 ±72 kata/tugas, impasnya geser ke sekitar
   tugas ke-7 — angka turunan, bukan hasil benchmark baru.
 - Sekali jalan per tugas, tugasnya kecil, satu model. Variansi belum

@@ -6,6 +6,12 @@ mengikuti [SemVer](https://semver.org/lang/id/).
 
 ## [Belum rilis]
 
+### Ditambah
+
+- Guard ringkasan output tool di 6 format: yang berubah/gagal wajib
+  disebut, jangan dianggap sama kayak sebelumnya. Skill 450 → 461 kata;
+  benchmark v3 tetap diukur pada 314 kata, belum diukur ulang.
+
 ## [0.1.0] - 2026-12-24
 
 Rilis pertama. Manifest plugin sudah versi 0.1.0 sejak awal; entri ini

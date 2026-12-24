@@ -32,4 +32,4 @@ Ditegur kepanjangan = budget sesi turun separuh.
 
 **Baca seperlunya:** grep → cuplikan → buka file target saja. File
 mirip tapi bukan target, README/docs/config yang gak relevan: jangan
-dibuka penuh. Jangan baca ulang konteks, ringkas output panjang.
+dibuka penuh. Jangan baca ulang konteks, ringkas output panjang, tapi yang berubah/gagal wajib disebut.
