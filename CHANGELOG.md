@@ -9,8 +9,12 @@ mengikuti [SemVer](https://semver.org/lang/id/).
 ### Ditambah
 
 - Guard ringkasan output tool di 6 format: yang berubah/gagal wajib
-  disebut, jangan dianggap sama kayak sebelumnya. Skill 450 → 461 kata;
-  benchmark v3 tetap diukur pada 314 kata, belum diukur ulang.
+  disebut, jangan dianggap sama kayak sebelumnya. Skill 450 → 461 kata.
+- Benchmark v4: skill 461 kata diukur ulang penuh, 226 → 134 kata
+  output (−40,7%), tes baseline 5/6 vs Ngirit 6/6, impas sekitar
+  tugas ke-30 pada run ini. Baseline jauh lebih irit dari v3 —
+  variansi antar-run disebut apa adanya di
+  `benchmark/results-v4-ringkas.md`.
 
 ## [0.1.0] - 2026-12-24
 

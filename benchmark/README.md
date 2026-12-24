@@ -45,9 +45,16 @@ Karakter total: 4.414 → 1.408 (−68,1%).
   boros dari v2 (214 vs 177): variansi antar-run nyata, angka persen
   jangan dibaca sebagai konstanta.
 - Sesudah v3 skill ditambah seksi gerbang keras + frasa berhenti
-  natural + guard ringkasan: sekarang **461 kata** (+147 dari 314), **belum diukur
-  ulang**. Dengan hemat v3 ±72 kata/tugas, impasnya geser ke sekitar
-  tugas ke-7 — angka turunan, bukan hasil benchmark baru.
+  natural + guard ringkasan: sekarang **461 kata** (+147 dari 314),
+  diukur ulang penuh (v4, 2026-12-24, dua mode segar, jawaban mentah
+  di `results/baseline-v4/` + `results/ngirit-v4/`, ringkasan
+  `results-v4-ringkas.md`): baseline 226 kata → Ngirit **134 kata
+  (−40,7%)**, karakter 1.808 → 966 (−46,6%), baris kode 57 → 21,
+  tes baseline **5/6** (debounce gagal: contoh pemakaian ikut blok
+  kode, `document` tak terdefinisi saat tes) vs Ngirit 6/6. Baseline
+  v4 jauh lebih irit dari v3 (226 vs 649, tugas sama) — variansi
+  antar-run gede. Hemat 92 kata/6 tugas = ±15,3/tugas vs skill 461 =
+  impas sekitar **tugas ke-30**, bukan tugas ke-7 turunan v3.
 - Sekali jalan per tugas, tugasnya kecil, satu model. Variansi belum
   diukur.
 - Hitungan kata skill = token dipisah whitespace (metode `run.py`,

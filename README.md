@@ -17,22 +17,26 @@ dengan vs tanpa Ngirit, semua jawaban mentah + skripnya ikut:
 
 | Ukuran | Tanpa Ngirit | Pakai Ngirit |
 |---|---:|---:|
-| Kata output, 6 tugas coding | 649 | **214 (−67%)** |
+| Kata output, 6 tugas coding (v4, skill 461 kata) | 226 | **134 (−41%)** |
 | File dibuka penuh, 2 tugas repo | 9 | **2 (−78%)** |
 | Kata laporan akhir, tugas repo | 207 | **55 (−73%)** |
-| Tes lulus | 6/6 + 3/3 | 5/6 + 3/3 |
+| Tes lulus | 5/6 + 3/3 | 6/6 + 3/3 |
 
 Yang biasanya gak diceritain skill lain, di sini diceritain:
 
-- Skill-nya sendiri **461 kata** input, sekali per sesi (benchmark v3
-  di atas diukur pada versi 314 kata; +147 kata gerbang keras +
-  frasa berhenti + guard ringkasan, belum diukur ulang). Dengan hemat ±72 kata/tugas
-  dari v3, versi sekarang balik modal di sekitar **tugas ke-7**. Satu pertanyaan
-  pendek doang? Ngirit malah nambah. Sesi coding panjang? Hemat.
-- Satu tes Ngirit gagal di v3 (5/6): fungsi debounce-nya bener, tapi
-  contoh pemakaian ikut satu blok kode dan error pas tes jalan.
-  Dihitung gagal apa adanya, gak di-rerun. Run sebelumnya 6/6 —
-  angkanya memang goyang antar-run, makanya jawaban mentahnya dibuka.
+- Skill-nya sendiri **461 kata** input, sekali per sesi. Benchmark v4
+  di atas mengukur versi sekarang persis. Hemat run ini cuma ±15
+  kata/tugas, jadi balik modalnya sekitar **tugas ke-30** — jauh
+  lebih lambat dari perkiraan lama. Satu pertanyaan pendek doang?
+  Ngirit malah nambah. Sesi coding panjang? Hemat.
+- Baseline v4 jauh lebih irit dari run sebelumnya (226 kata vs 649
+  di v3, tugas sama persis): variansi antar-run gede, persennya
+  jangan dibaca sebagai konstanta. Historis v3 (skill 314 kata):
+  649 → 214 (−67%), tes Ngirit 5/6. Detail + jawaban mentah v4:
+  [`benchmark/results-v4-ringkas.md`](benchmark/results-v4-ringkas.md).
+- Satu tes baseline gagal di v4 (debounce): contoh pemakaian ikut
+  satu blok kode dan error pas tes jalan — pola yang sama kayak
+  kegagalan Ngirit di v3. Dihitung gagal apa adanya, gak di-rerun.
 - Angkanya kata/karakter, **bukan token persis** — token tergantung
   tokenizer tiap model.
 - Sekali jalan per tugas, satu model, tugasnya kecil. Skripnya di
@@ -128,10 +132,10 @@ kasih star ⭐ — gratis, gak makan token.
 **Ngirit** — *"Why waste tokens when you can be frugal?"* An
 Indonesian-language token-saving skill for AI coding agents: terse
 replies, minimal code, read only what you need. Open benchmark in
-this repo: −67% output words, −78% files opened, break-even around
-task 7 at current size (the skill is now 461 words; the benchmark
-above measured the 314-word version, hard-gate section added since,
-not yet re-measured; one of six tests failed on a usage example bundled into the code
-block — counted as-is, no rerun). Install
+this repo: −41% output words in the latest run (v4, current 461-word
+skill; baseline was far terser than in v3's −67%, so break-even moved
+to around task 30 — run-to-run variance is large, raw answers are in
+the repo), −78% files opened. One baseline test failed on a usage
+example bundled into the code block — counted as-is, no rerun. Install
 via Claude Code plugin marketplace (`reyzzprjkt/ngirit`), copy
 `skills/ngirit/`, or paste `AGENTS.md` into any agent. MIT.
