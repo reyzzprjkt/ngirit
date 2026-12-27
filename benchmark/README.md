@@ -55,6 +55,9 @@ Karakter total: 4.414 → 1.408 (−68,1%).
   v4 jauh lebih irit dari v3 (226 vs 649, tugas sama) — variansi
   antar-run gede. Hemat 92 kata/6 tugas = ±15,3/tugas vs skill 461 =
   impas sekitar **tugas ke-30**, bukan tugas ke-7 turunan v3.
+- Sesudah v4: +5 kata aturan grep semua penulis state, skill
+  **466 kata**, belum diukur ulang; impas turunan v4 tetap sekitar
+  tugas ke-30 (466/15,3 ≈ 30,4).
 - Sekali jalan per tugas, tugasnya kecil, satu model. Variansi belum
   diukur.
 - Hitungan kata skill = token dipisah whitespace (metode `run.py`,

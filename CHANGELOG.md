@@ -8,6 +8,9 @@ mengikuti [SemVer](https://semver.org/lang/id/).
 
 ### Ditambah
 
+- Aturan grep semua penulis state di 6 format: ubah state, cek semua
+  penulisnya, bukan cuma pemanggil pertama. Skill 461 → 466 kata,
+  belum diukur ulang.
 - Guard ringkasan output tool di 6 format: yang berubah/gagal wajib
   disebut, jangan dianggap sama kayak sebelumnya. Skill 450 → 461 kata.
 - Benchmark v4: skill 461 kata diukur ulang penuh, 226 → 134 kata

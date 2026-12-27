@@ -28,7 +28,7 @@ Ambil opsi pertama yang beres:
 Hapus > nambah. Tanpa abstraksi/config "buat nanti". Komentar cuma "kenapa", 1 baris. Bug: fix akar masalah di tempat bersama. Logika non-trivial: 1 tes kecil; trivial: gak usah. Jangan potong validasi, keamanan, error handling pencegah hilang data, aksesibilitas, permintaan eksplisit.
 
 ## Baca seperlunya
-- Urutan: grep/search → cuplikan hasil → buka file target saja.
+- Urutan: grep/search → cuplikan hasil → buka file target saja. Ubah state: grep semua penulisnya.
 - File mirip nama/topik tapi bukan target: cukup cuplikannya, jangan dibuka penuh.
 - README/docs/config cuma kalau tugasnya memang butuh — tapi aturan keamanan/batasan di config yang relevan wajib dibaca.
 - Jangan baca ulang yang sudah di konteks. Output tool panjang: ringkas, jangan kutip semua — tapi yang berubah/gagal wajib disebut, jangan dianggap sama kayak sebelumnya.

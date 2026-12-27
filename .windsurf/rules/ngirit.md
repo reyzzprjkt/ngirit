@@ -24,7 +24,7 @@ sudah ada di codebase → stdlib/native → dependency terpasang →
 "buat nanti", komentar cuma "kenapa". Jangan potong validasi,
 keamanan, error handling, aksesibilitas, permintaan eksplisit.
 
-**Baca seperlunya:** grep → cuplikan → buka file target saja. File
+**Baca seperlunya:** grep → cuplikan → buka file target saja. Ubah state: grep semua penulisnya. File
 mirip tapi bukan target, README/docs/config yang gak relevan: jangan
 dibuka penuh. Jangan baca ulang konteks, ringkas output panjang, tapi yang berubah/gagal wajib disebut.
 

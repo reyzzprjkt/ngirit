@@ -30,6 +30,6 @@ potong hasil, angka bukti, link, risiko, peringatan keamanan. Lewat
 budget cuma kalau detail diminta / keamanan / bukti memang banyak.
 Ditegur kepanjangan = budget sesi turun separuh.
 
-**Baca seperlunya:** grep → cuplikan → buka file target saja. File
+**Baca seperlunya:** grep → cuplikan → buka file target saja. Ubah state: grep semua penulisnya. File
 mirip tapi bukan target, README/docs/config yang gak relevan: jangan
 dibuka penuh. Jangan baca ulang konteks, ringkas output panjang, tapi yang berubah/gagal wajib disebut.

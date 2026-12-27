@@ -24,8 +24,9 @@ dengan vs tanpa Ngirit, semua jawaban mentah + skripnya ikut:
 
 Yang biasanya gak diceritain skill lain, di sini diceritain:
 
-- Skill-nya sendiri **461 kata** input, sekali per sesi. Benchmark v4
-  di atas mengukur versi sekarang persis. Hemat run ini cuma ±15
+- Skill-nya sendiri **466 kata** input, sekali per sesi. Benchmark v4
+  di atas mengukur versi 461 kata; +5 kata aturan grep penulis state
+  (2026-12-27) belum diukur ulang. Hemat run ini cuma ±15
   kata/tugas, jadi balik modalnya sekitar **tugas ke-30** — jauh
   lebih lambat dari perkiraan lama. Satu pertanyaan pendek doang?
   Ngirit malah nambah. Sesi coding panjang? Hemat.
@@ -132,8 +133,8 @@ kasih star ⭐ — gratis, gak makan token.
 **Ngirit** — *"Why waste tokens when you can be frugal?"* An
 Indonesian-language token-saving skill for AI coding agents: terse
 replies, minimal code, read only what you need. Open benchmark in
-this repo: −41% output words in the latest run (v4, current 461-word
-skill; baseline was far terser than in v3's −67%, so break-even moved
+this repo: −41% output words in the latest run (v4, 461-word skill at
+measurement, current 466-word version not yet re-measured; baseline was far terser than in v3's −67%, so break-even moved
 to around task 30 — run-to-run variance is large, raw answers are in
 the repo), −78% files opened. One baseline test failed on a usage
 example bundled into the code block — counted as-is, no rerun. Install
