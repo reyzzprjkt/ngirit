@@ -8,6 +8,10 @@ mengikuti [SemVer](https://semver.org/lang/id/).
 
 ### Ditambah
 
+- Aturan tes/proses background/queued ≠ lulus di 6 format: tunggu
+  hasil akhirnya sebelum klaim selesai. Skill 466 → 474 kata,
+  belum diukur ulang.
+
 - Aturan grep semua penulis state di 6 format: ubah state, cek semua
   penulisnya, bukan cuma pemanggil pertama. Skill 461 → 466 kata,
   belum diukur ulang.
