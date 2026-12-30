@@ -8,6 +8,10 @@ mengikuti [SemVer](https://semver.org/lang/id/).
 
 ### Ditambah
 
+- Aturan cakupan ubah di 6 format: ubah cuma cakupan tugas,
+  file/config lain jangan disentuh. Skill 482 → 488 kata (sekalian
+  memangkas frasa metadata), belum diukur ulang.
+
 - Aturan metadata internal/statistik/debug jangan bocor ke laporan
   kecuali diminta, di 6 format. Skill 474 → 482 kata, belum diukur
   ulang.
