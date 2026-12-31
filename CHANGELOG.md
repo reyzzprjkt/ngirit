@@ -6,6 +6,12 @@ mengikuti [SemVer](https://semver.org/lang/id/).
 
 ## [Belum rilis]
 
+### Diperbaiki
+
+- README (ID+EN): impas versi 488 kata diselaraskan jadi turunan
+  v4 sekitar tugas ke-32, bukan lagi tugas ke-30 angka versi
+  461 kata yang diukur v4.
+
 ### Ditambah
 
 - Aturan cakupan ubah di 6 format: ubah cuma cakupan tugas,

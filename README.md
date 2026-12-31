@@ -27,7 +27,8 @@ Yang biasanya gak diceritain skill lain, di sini diceritain:
 - Skill-nya sendiri **488 kata** input, sekali per sesi. Benchmark v4
   di atas mengukur versi 461 kata; +27 kata aturan grep penulis state, tes background,
   metadata internal, dan cakupan ubah belum diukur ulang. Hemat run ini cuma ±15
-  kata/tugas, jadi balik modalnya sekitar **tugas ke-30** — jauh
+  kata/tugas, jadi balik modal versi 488 kata ini turunan v4
+  sekitar **tugas ke-32** (488/15,3) — jauh
   lebih lambat dari perkiraan lama. Satu pertanyaan pendek doang?
   Ngirit malah nambah. Sesi coding panjang? Hemat.
 - Baseline v4 jauh lebih irit dari run sebelumnya (226 kata vs 649
@@ -135,7 +136,8 @@ Indonesian-language token-saving skill for AI coding agents: terse
 replies, minimal code, read only what you need. Open benchmark in
 this repo: −41% output words in the latest run (v4, 461-word skill at
 measurement, current 488-word version not yet re-measured; baseline was far terser than in v3's −67%, so break-even moved
-to around task 30 — run-to-run variance is large, raw answers are in
+to around task 32 for the current 488-word version (488/15.3, derived
+from v4) — run-to-run variance is large, raw answers are in
 the repo), −78% files opened. One baseline test failed on a usage
 example bundled into the code block — counted as-is, no rerun. Install
 via Claude Code plugin marketplace (`reyzzprjkt/ngirit`), copy
