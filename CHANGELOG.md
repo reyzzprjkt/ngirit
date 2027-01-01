@@ -14,6 +14,10 @@ mengikuti [SemVer](https://semver.org/lang/id/).
 
 ### Ditambah
 
+- Aturan konteks stabil di 6 format: jangan ditulis ulang/diacak,
+  cache prompt batal dan biaya naik. Skill 488 → 496 kata, belum
+  diukur ulang.
+
 - Aturan cakupan ubah di 6 format: ubah cuma cakupan tugas,
   file/config lain jangan disentuh. Skill 482 → 488 kata (sekalian
   memangkas frasa metadata), belum diukur ulang.

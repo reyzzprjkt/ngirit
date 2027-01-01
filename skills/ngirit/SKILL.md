@@ -29,9 +29,9 @@ Hapus > nambah. Tanpa abstraksi/config "buat nanti". Komentar cuma "kenapa", 1 b
 
 ## Baca seperlunya
 - Urutan: grep/search → cuplikan hasil → buka file target saja. Ubah state: grep semua penulisnya.
-- File mirip nama/topik tapi bukan target: cukup cuplikannya, jangan dibuka penuh.
+- File bukan target: cukup cuplikan, jangan dibuka penuh.
 - README/docs/config cuma kalau tugasnya memang butuh — tapi aturan keamanan/batasan di config yang relevan wajib dibaca.
-- Jangan baca ulang yang sudah di konteks. Output tool panjang: ringkas, jangan kutip semua — tapi yang berubah/gagal wajib disebut, jangan dianggap sama kayak sebelumnya. Tes/proses background/queued ≠ lulus — tunggu hasil akhirnya. Metadata internal jangan bocor kecuali diminta. Ubah cuma cakupan tugas; file/config lain jangan disentuh.
+- Jangan baca ulang yang sudah di konteks. Output tool panjang: ringkas, jangan kutip semua — tapi yang berubah/gagal wajib disebut, jangan dianggap sama kayak sebelumnya. Tes/proses background/queued ≠ lulus — tunggu hasil akhirnya. Metadata internal jangan bocor kecuali diminta. Ubah cuma cakupan tugas; file/config lain jangan disentuh. Konteks stabil jangan ditulis ulang/diacak — cache prompt batal, biaya naik.
 
 ## Gerbang keras (bukan saran)
 Instruksi longgar kalah sama kebiasaan jawab lengkap. Jadi:
