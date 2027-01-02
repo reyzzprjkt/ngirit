@@ -14,6 +14,10 @@ mengikuti [SemVer](https://semver.org/lang/id/).
 
 ### Ditambah
 
+- Aturan identifier persis di 6 format: nama/identifier disalin
+  apa adanya, jangan dipotong atau di-ASCII-kan. Skill 496 →
+  501 kata, belum diukur ulang.
+
 - Aturan konteks stabil di 6 format: jangan ditulis ulang/diacak,
   cache prompt batal dan biaya naik. Skill 488 → 496 kata, belum
   diukur ulang.
